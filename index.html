@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Test WebPage</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      font-family: Arial, sans-serif;
+      height: 100%;
+      background: url('server-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #000;
+    }
+
+    .sticky-header {
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #000;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .sticky-header h1 {
+      font-size: 2.2rem;
+    }
+
+    .sticky-header h2 {
+      font-size: 1.2rem;
+      color: #444;
+      margin-top: 5px;
+    }
+
+    .content-box {
+      width: 100%;
+      max-width: 1000px;
+      margin: 30px auto;
+      background-color: rgba(255, 255, 255, 0.95);
+      padding: 25px;
+      border: 1px solid #000;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .footer {
+      text-align: right;
+      font-size: 0.85rem;
+      color: #333;
+      padding: 20px;
+      max-width: 1000px;
+      margin: 0 auto 30px auto;
+    }
+
+    @media (max-width: 600px) {
+      .sticky-header h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sticky-header">
+    <h1>(Insert Name)’s WebPage</h1>
+    <h2>Welcome on (insertname).local</h2>
+  </div>
+
+  <div class="content-box">
+    This page is served for a simple testing page for our amazing server. We are proud to inform the committee that if this page is shown using our domain, it means we successfully completed the server management part of the test.
+  </div>
+
+  <div class="content-box">
+    This page is meant as a simple visual signal for the students to verify that their server configuration works as intended. It is hosted on a Debian server and should be accessible locally. Once DNS is configured on the Windows Server, the domain should resolve correctly.
+  </div>
+
+  <div class="content-box">
+    The setup simulates a real-world small-business environment where web services are hosted on a Linux server while DNS and domain routing is managed by a Windows Server. This separation ensures that the students demonstrate skills in both environments.
+  </div>
+
+  <div class="footer">
+    Vizsga 2025, made by MB<br>
+    Created with ChatGPT
+  </div>
+
+</body>
+</html>
